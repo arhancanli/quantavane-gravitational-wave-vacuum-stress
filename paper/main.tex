@@ -1,0 +1,227 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\pd}{\partial}\newcommand{\vac}[1]{\langle #1\rangle}
+\newcommand{\CC}{C_1\!\cdot C_2}\newcommand{\eps}{\varepsilon}\newcommand{\dd}{d}
+\emergencystretch=2em
+\title{\vspace{-14mm}Vacuum stress of a massless scalar field\\ in weak gravitational waves}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 30 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We evaluate the renormalised stress tensor of a free massless scalar field, with any curvature coupling, in the incoming vacuum of weak gravitational waves, to second order in the waves. The result is a closed formula in the linearised Weyl tensor and the retarded inverse of the wave operator. Of the products of two amplitudes only those of equal helicity contribute, if both momenta are counted as incoming, and for them the loop integral reduces to its ultraviolet pole. In principle the formula should be contained in known nonlocal effective actions; it is calculated here separately. We use it for a question of Flanagan and Wald. They showed in perturbation theory, for long wavelengths, that the energy along light rays, averaged also across the rays, is positive if incoming gravitational waves do not dominate, and they proposed a condition on the vacuum stress under which this restriction could be dropped. On the light rays of the background the condition does not hold: the averaged integral takes both signs, for every weight, because a rotation of the polarisation by 45 degrees reverses the sign of the stress tensor. This says nothing about achronal light rays. The total energy and momentum of the vacuum stress are zero, in agreement with a statement of Mirzabekian and Vilkovisky that vacuum polarisation does not change the mass. All results are perturbative: second order in the waves, first order in Planck's constant.
+\end{abstract}
+
+\section{Result, meaning and limits}
+\subsection{What is known and what is added}
+The one-loop action of quantum fields in a weak gravitational field is known to third order in the curvature. Barvinsky, Gusev, Vilkovisky and Zhytnikov \cite{BGVZ} gave it in terms of the Ricci tensor, for spacetimes without incoming gravitational waves. Mirzabekian, Vilkovisky and Zhytnikov rewrote it in terms of the Weyl tensor and the Ricci scalar and noted that this form is suitable for coherent incoming gravitational waves \cite[p.~10]{MVZ}. Mirzabekian and Vilkovisky \cite[pp.~17--18]{MV98} stated in words that the vacuum stress does not change the total mass: ``the ADM mass remains unaffected by quantum corrections and equal to the energy in $T^{\mu\nu}_{\rm source}$ calculated on an initial hypersurface (plus the energy of an incoming gravitational wave if any)''. It is textbook relativity that the mass is the incoming energy if everything disperses in the past.
+
+This note adds three things: the value of the vacuum stress for free incoming waves in closed form (Theorem \ref{main}), evaluated by a separate short calculation and not from the form factors of \cite{BGVZ,MVZ}, with which we have not compared it; its sign along light rays (Theorem \ref{rays}); and the consequence for a condition that Flanagan and Wald proposed in \cite{FW}, where the second-order vacuum stress is called ``not explicitly known''. We make no claim of priority for the formula.
+
+\subsection{The formula}
+We use $c=1$, the signature $(-,+,+,+)$ and $\Box=\eta^{ab}\pd_a\pd_b$. Let $h_{ab}$ be a real solution of the linearised vacuum Einstein equation,
+\begin{equation}\label{wave}
+h_{ab}(x)=\sum_{\pm}\int\dd^3k\;a_\pm(k)\,e^\pm_a e^\pm_b\,e^{ik\cdot x}+\text{c.c.},\qquad k^0=|\mathbf k|,
+\end{equation}
+with null polarisation vectors $e^\pm(k)$, $e^-=\overline{e^+}$, $e^+\!\cdot e^-=1$, $e^\pm\!\cdot k=0$, and amplitudes $a_\pm$ whose support is compact and does not contain $\mathbf k=0$ and for which $a_\pm e^\pm_ae^\pm_b$ is smooth. Let $g=\eta+\eps h+\eps^2h^{(2)}+\dots$ solve the vacuum Einstein equation to second order in $\eps$, and let $\phi$ be a free massless scalar field, $(\Box_g-\xi R)\phi=0$, in the incoming vacuum state. Its renormalised stress tensor vanishes on flat space, and it vanishes at first order in $\eps$ because the linearised Ricci tensor is zero \cite{Ho,FW}. Let $C_{abcd}$ be the linearised Weyl tensor of $h$, let a dot between two such tensors mean the contraction of all four index pairs, and let $\Box^{-1}$ be the retarded inverse.
+
+\begin{theorem}\label{main}
+$\vac{T_{ab}}=\eps^2\,\mathcal T_{ab}+O(\eps^3)$ with
+\begin{equation}\label{five}
+\mathcal T_{ab}=\frac{\hbar}{11520\pi^2}\Bigl\{\Box^{-1}\bigl[C\cdot\pd_a\pd_bC-\pd_aC\cdot\pd_bC\bigr]-\bigl(\tfrac{13}{2}-30\xi\bigr)\bigl(\pd_a\pd_b\Box^{-1}-\eta_{ab}\bigr)(C\cdot C)\Bigr\}.
+\end{equation}
+\end{theorem}
+\noindent There is no free constant in (\ref{five}): the local terms that renormalisation leaves open vanish at this order on a vacuum background. The trace of (\ref{five}) is $(19-90\xi)\,\hbar\,C\cdot C/(11520\pi^2)$. For $\xi=1/6$ this is $\hbar\,C\cdot C/(2880\pi^2)$, the trace anomaly, which was not put in. For a single plane wave (\ref{five}) gives zero, as it must \cite{De,Gi}. The theorem is a statement of one-loop perturbation theory, and its proof has the level of rigour that is usual there: dimensional regularisation, plane waves first, then superposition.
+
+\subsection{Light rays}
+Let $\ell$ be a null vector. Only the first term of (\ref{five}) contributes to the integral of $\mathcal T_{ab}\ell^a\ell^b$ along a light ray $x+\lambda\ell$. With $\pd_\ell=\ell^a\pd_a$ and the Laplace operator $\Delta_\perp$ across the rays
+\begin{equation}\label{six}
+\int\mathcal T_{ab}\ell^a\ell^b\,\dd\lambda=\frac{\hbar}{5760\pi^2}\,(-\Delta_\perp)^{-1}\!\int\pd_\ell C\cdot\pd_\ell C\,\dd\lambda .
+\end{equation}
+
+\begin{theorem}\label{rays}
+Let $S\neq0$ be an integrable real function on the plane across the rays, or a point mass, and let $A_S[h]$ be the integral {\rm(\ref{six})} averaged across the rays with the weight $S$. Then $A_S[h]>0$ for some waves {\rm(\ref{wave})} and $A_S[h]<0$ for others. More precisely, the replacement $a_+\to i\,a_+$, $a_-\to-i\,a_-$, a rotation of all polarisations by $45$ degrees, changes $\mathcal T_{ab}$ into $-\mathcal T_{ab}$, and $A_S$ is not identically zero.
+\end{theorem}
+
+\noindent\textbf{The condition of Flanagan and Wald.} In \cite{FW} the semiclassical Einstein equation is solved in perturbation theory, with reduction of order. If incoming gravitational waves do not dominate, the energy along light rays, averaged across the rays with a certain weight, is shown to be positive. In Section VII.C the authors drop the assumption on the waves and take the incoming vacuum. Their quantity (7.21) is our $\mathcal T_{ab}$, and they write: ``The condition is that the ANEC integral of the quantity (7.21) should always be nonnegative. We conjecture that this is the case.'' If it holds, they say, their positivity result needs no assumption on the incoming waves. Three readings have to be kept apart.
+\begin{enumerate}\itemsep1pt
+\item[(A)] \emph{The integral of {\rm(7.21)} along each light ray of the flat background.} This is how we read the sentence at order $\eps^2$, because $\vac{T_{ab}}$ starts at this order and the bending of the ray enters later. By Theorem \ref{rays}, with a point mass as weight, the condition does not hold.
+\item[(B)] \emph{The integral averaged across the rays}, to which their positivity result refers. By Theorem \ref{rays} the condition does not hold either, for any weight. So the restriction on incoming waves in \cite{FW} cannot simply be dropped.
+\item[(C)] \emph{Achronal light rays.} Their general definition (1.5) speaks of complete achronal light rays of the spacetime. For fixed $\eps>0$ this is a different question, and it is not answered here. A complete light ray in a vacuum spacetime along which the tidal field across the ray does not vanish identically has conjugate points and is not achronal \cite[Sections 4.4, 4.5]{HE}. For such rays an achronal condition says nothing.
+\end{enumerate}
+In particular there is no conflict with the theorem of Kontou and Olum \cite{KO} on achronal light rays, and the self-consistent achronal condition of Graham and Olum \cite{GO} is not touched.
+
+\subsection{What it does not mean}
+The effect is small. For waves of wave number $k$ the vacuum stress is smaller than the effective energy of the waves themselves by a factor of order $\hbar Gk^2$. No wormhole and no negative total mass follows; the total energy and momentum of $\mathcal T_{ab}$ are zero (Section \ref{sec:mass}). It was known that quantum fields on given curved backgrounds can violate the averaged null energy condition \cite{WY,Vi}, \cite[Appendix E]{FW}; the argument of \cite{Vi} uses the scale anomaly and gives nothing for vacuum backgrounds. Here the background is a vacuum, and averaging across the rays does not help. Nothing is said about strong waves, higher orders in $\hbar$ or $\eps$, or the stability of flat space. For head-on collisions of plane waves quantum fields and their stress tensor near the horizon were studied in \cite{Yu,DV1,DV2}. A possible role of nonlocal anomaly terms for gravitational waves is discussed in \cite{MN}.
+
+\section{The amplitude}\label{sec:amp}
+We set $\hbar=1$ and take two waves $h_i=e_ie_i\,e^{ik_i\cdot x}$ with $k_i^2=e_i^2=e_i\cdot k_i=0$, where $k_1,k_2$ may have either sign of the frequency. Write
+\begin{gather*}
+q=k_1+k_2,\qquad K=k_1-k_2,\qquad q^2=2k_1\!\cdot k_2\neq0,\\
+\CC=\bigl[(k_1\!\cdot k_2)(e_1\!\cdot e_2)-(k_1\!\cdot e_2)(k_2\!\cdot e_1)\bigr]^2 .
+\end{gather*}
+The last expression is the contraction of the two linearised Weyl tensors. We need the terms bilinear in $h_1$ and $h_2$. We call the helicities equal if $C_1$ and $C_2$ are both self-dual or both anti-self-dual, and opposite otherwise. For the wave (\ref{wave}) the terms with $a_+$ and $\bar a_-$ belong to one class and those with $a_-$ and $\bar a_+$ to the other.
+
+The field lives in $4-2\epsilon$ dimensions, and the background does not depend on the extra dimensions. A mode has the momentum $(p,\mu)$ with a four-dimensional $p$ and an extra component of length $\mu$; it is on shell if $p^2=-\mu^2$. The field equation is $\pd_a(\sqrt{-g}\,g^{ab}\pd_b\phi)=0$, since $R=0$ to second order. Let $A$ be the tree amplitude for a mode that enters with $(p,\mu)$, absorbs both waves and leaves with $(p+q,\mu)$, both on shell. Put $t_i=(p+k_i)^2+\mu^2=2p\cdot k_i$. Then $t_1+t_2=-q^2$.
+
+\begin{lemma}\label{amp}
+For equal helicities
+$\displaystyle A=\frac{\CC}{(q^2)^2}\;\mu^4\Bigl(\frac1{t_1}+\frac1{t_2}\Bigr).$ For opposite helicities $\CC=0$, and $A$ is $(m\cdot p)^4(1/t_1+1/t_2)$ up to a constant, where $m$ is a null vector orthogonal to $k_1$ and $k_2$.
+\end{lemma}
+\begin{proof}
+Since $q^2\ne0$ we may add multiples of $k_i$ to $e_i$ so that $e_1\cdot k_2=e_2\cdot k_1=0$. This is a gauge transformation, and $A$ does not change. Write $s=q^2$ and $e_{12}=e_1\cdot e_2$. Two first-order vertices and one second-order vertex give
+\begin{equation}\label{tree}
+A=(e_1\!\cdot p)^2(e_2\!\cdot p)^2\Bigl(\frac1{t_1}+\frac1{t_2}\Bigr)-(p+q)_a\,\mathfrak g^{ab}\,p_b ,
+\end{equation}
+where $\mathfrak g^{ab}$ is the part of $\sqrt{-g}\,g^{ab}$ that is bilinear in the two waves.
+
+\emph{Equal helicities.} The null vectors $e_1,e_2$ span the plane orthogonal to $k_1,k_2$. Hence $\CC=s^2e_{12}^2/4$ and $-\mu^2=p^2=2(e_1\!\cdot p)(e_2\!\cdot p)/e_{12}+t_1t_2/s$, that is
+\[
+(e_1\!\cdot p)(e_2\!\cdot p)=-\frac{e_{12}}{2s}\,(\mu^2s+t_1t_2).
+\]
+With $1/t_1+1/t_2=-s/(t_1t_2)$ the first term of (\ref{tree}) is
+\[
+-\frac{e_{12}^2}{4s}\Bigl(t_1t_2+2\mu^2s+\frac{\mu^4s^2}{t_1t_2}\Bigr).
+\]
+The second-order vacuum equation in harmonic gauge gives, with $(vw)=v_aw_b+w_av_b$,
+\[
+h^{(2)}=\frac{e_{12}^2}{s}\Bigl[\tfrac12(k_1k_2)+k_1k_1+k_2k_2\Bigr]+\frac{e_{12}}2(e_1e_2),
+\qquad
+\mathfrak g=-h^{(2)}+e_{12}(e_1e_2)+\frac{e_{12}^2}4\,\mathbf 1 .
+\]
+Here $\mathbf 1$ is the inverse flat metric in all $4-2\epsilon$ dimensions. The volume factor $\sqrt{-g}$ multiplies the extra components of $g^{ab}$ too, and this contributes $-\mu^2e_{12}^2/4$ to (\ref{tree}); a calculation with the four components of $p$ alone misses this term, and the cancellation below then fails. With $(p+q)\cdot k_1=-t_2/2$, $(p+q)\cdot k_2=-t_1/2$ and $(p+q)\cdot p+\mu^2=-s/2$ the second term of (\ref{tree}) is $e_{12}^2(t_1t_2+2\mu^2s)/(4s)$. The sum is $-e_{12}^2\mu^4s/(4t_1t_2)$, which is the claim.
+
+\emph{Opposite helicities.} Now $e_1$ and $e_2$ are multiples of the same null vector $m$. So $e_{12}=0$ and $\CC=0$, the bilinear part of the Ricci tensor and $\mathfrak g$ vanish, and only the first term of (\ref{tree}) is left.
+\end{proof}
+
+For $\mu=0$ and equal helicities the amplitude vanishes. This is why the loop has no cut in four dimensions and (\ref{five}) contains no logarithm. The method, to build loop amplitudes from tree amplitudes with $\mu\neq0$, is that of Bern, Dixon, Perelstein and Rozowsky for loop amplitudes of gravitons \cite{BDPR}.
+
+\section{The loop integral}\label{sec:loop}
+\begin{proof}[Proof of Theorem \ref{main}]
+\emph{Reduction to the tree amplitude.} To second order in the waves, the expectation value of $\pd_a\phi\,\pd_b\phi$ is an integral over $(p,\mu)$ of propagators and vertices, with the momentum $q$ flowing out at the point $x$. If one of the two lines that meet at $x$ is cancelled by a factor in the numerator, the integral depends on $k_1$ or $k_2$ alone, and the same is true for all terms in which the operator $T_{ab}$ itself is corrected by the metric. Since $k_i^2=0$ these integrals have no scale and vanish. So
+\begin{equation}\label{loop}
+\vac{\pd_a\phi\,\pd_b\phi}=\int\frac{\dd^{4-2\epsilon}p}{(2\pi)^{4}}\;\frac{(p+q)_a\,p_b\;A(p,\mu)}{(p^2+\mu^2)\,((p+q)^2+\mu^2)},
+\end{equation}
+after a Wick rotation and symmetrised in $a,b$, with the on-shell amplitude $A$ of Lemma \ref{amp}. The same holds for $\vac{\phi^2}$ without the factor $(p+q)_ap_b$.
+
+\emph{Opposite helicities.} The denominators do not change under rotations of the plane orthogonal to $k_1$ and $k_2$. Under these rotations $(m\cdot p)^4$ has weight $4$, and $(p+q)_ap_b$ has parts of weight at most $2$ in absolute value. So the integral is zero.
+
+\emph{Equal helicities.} Each of the two terms of $A$ gives a triangle integral with the factor $\mu^4$. For the first one
+\[
+J[f]=\int\frac{\dd^{4-2\epsilon}p}{(2\pi)^4}\,\frac{\mu^4 f(p)}{(p^2+\mu^2)((p+k_1)^2+\mu^2)((p+q)^2+\mu^2)} .
+\]
+Integration over the direction of the extra components shows that $\mu^4$ can be replaced by $-\epsilon(1-\epsilon)\pi^{-2}$ if the dimension is raised to $8-2\epsilon$. So only the ultraviolet pole in $8-2\epsilon$ dimensions contributes. With Feynman parameters $x_1,x_2,x_3$ for the three lines, $p=p'-x_2k_1-x_3q$ and $\Delta=x_1x_3q^2$, and with $\langle\,\cdot\,\rangle_x$ for the integral over the simplex, $\langle x_1^\alpha x_2^\beta x_3^\gamma\rangle_x=\alpha!\,\beta!\,\gamma!/(\alpha+\beta+\gamma+2)!$, one finds for $\epsilon\to0$
+\[
+J[1]=\frac{\langle\Delta\rangle_x}{16\pi^2}=\frac{1}{16\pi^2}\,\frac{q^2}{24},\qquad
+J[p'_ap'_b]=-\frac{\eta_{ab}}4\,\frac{\langle\Delta^2\rangle_x}{16\pi^2}=-\frac{\eta_{ab}}{16\pi^2}\,\frac{(q^2)^2}{720}.
+\]
+The second term of $A$ is the same with $k_1$ and $k_2$ exchanged. Therefore
+\begin{equation}\label{phi2}
+\vac{\phi^2}=\frac{2\,\CC}{(q^2)^2}\cdot\frac{q^2}{24\cdot16\pi^2}=\frac{\CC}{192\pi^2q^2}.
+\end{equation}
+In the numerator $(p+q)_ap_b$ the part without $p'$ is, for the first term,
+\[
+\bigl((x_1+x_2)q-x_2k_1\bigr)_a\bigl(-x_3q-x_2k_1\bigr)_b .
+\]
+We multiply by $\Delta$, integrate, symmetrise and add the term with $k_2$. With $k_{1a}k_{1b}+k_{2a}k_{2b}=\frac12(q_aq_b+K_aK_b)$ the coefficient of $q_aq_b$ is $q^2(-12-2+1)/720$ and that of $K_aK_b$ is $q^2/720$. With $u=1/(11520\pi^2)$, so that $1/(16\pi^2)=720u$, the result is
+\begin{equation}\label{dd}
+\vac{\pd_a\phi\,\pd_b\phi}=u\,\CC\Bigl[\frac{K_aK_b-13\,q_aq_b}{q^2}-2\eta_{ab}\Bigr].
+\end{equation}
+In $(\pd\phi)^2$ all $4-2\epsilon$ components are summed. On shell $(p+q)\cdot p+\mu^2=-q^2/2$, so
+\begin{equation}\label{kin}
+\vac{(\pd\phi)^2}=-\tfrac12q^2\vac{\phi^2}=-30\,u\,\CC .
+\end{equation}
+The stress tensor is $T_{ab}=\pd_a\phi\pd_b\phi-\frac12g_{ab}(\pd\phi)^2+\xi(g_{ab}\Box_g-\nabla_a\nabla_b+G_{ab})\phi^2$. At this order only the terms with the flat metric contribute, and (\ref{phi2})--(\ref{kin}) give
+\begin{equation}\label{mom}
+\mathcal T_{ab}=u\,\CC\Bigl[\frac{K_aK_b}{q^2}-(13-60\xi)\Bigl(\frac{q_aq_b}{q^2}-\eta_{ab}\Bigr)\Bigr].
+\end{equation}
+
+\emph{Position space.} For $C=C_1e^{ik_1\cdot x}+C_2e^{ik_2\cdot x}$ the bilinear part of $C\cdot\pd_a\pd_bC-\pd_aC\cdot\pd_bC$ is $-K_aK_b\,\CC\,e^{iq\cdot x}$, that of $C\cdot C$ is $2\,\CC\,e^{iq\cdot x}$, and $\Box^{-1}$ is $-1/q^2$. So (\ref{mom}) is (\ref{five}). The expectation value in the incoming vacuum is the retarded boundary value of (\ref{mom}). This is a rational function with the single denominator $q^2$. For normalised polarisations $|\CC|=(q^2)^2/4$, so that $\CC/q^2$ is continuous and vanishes where $q^2\to0$, and no contribution is concentrated at parallel momenta.
+
+\emph{Renormalisation.} The result has no pole in $\epsilon$. The conserved local tensors of the right dimension are the variations of $\int\!\sqrt{-g}\,R^2$, $\int\!\sqrt{-g}\,R_{ab}R^{ab}$ and of the Euler density. The first two vanish on vacuum backgrounds, the third one identically. So a different renormalisation gives the same result.
+\end{proof}
+
+\begin{remark}
+Conservation was not used, and it is a check of (\ref{mom}): $q\cdot K=0$, and the second bracket is transverse. So is the trace: the difference between (\ref{dd}), summed over four components, and (\ref{kin}) is the anomaly. Helicity selection and conservation alone fix $\mathcal T_{ab}$ up to two numbers. The anomaly together with (\ref{phi2}) gives one relation between them for each $\xi$. The number that is left, the coefficient of $K_aK_b$, is the one that decides the integrals along light rays. The number in (\ref{phi2}) can be compared with the heat kernel: in proper time $\vac{\phi^2}=\frac1{16\pi^2}\int_0^\infty G(-s\Box)(C\cdot C)\,\dd s$ with $G(z)=\langle x_1^2x_3^2e^{-x_1x_3z}\rangle_x$, and $G(0)=\frac1{180}$, $G'(0)=-\frac1{1120}$ are the known coefficients of $|\mathrm{Riem}|^2$ and $|\nabla\mathrm{Riem}|^2$ in the second and third heat kernel coefficients.
+\end{remark}
+
+\section{Light rays}\label{sec:rays}
+\begin{proof}[Proof of {\rm(\ref{six})} and Theorem \ref{rays}]
+Integration over $\lambda$ removes total derivatives $\pd_\ell$, so only $-2\,\pd_\ell C\cdot\pd_\ell C$ is left of the first bracket in (\ref{five}), and nothing of the second. On functions that are constant along $\ell$ the operator $\Box$ is $\Delta_\perp$. This is (\ref{six}), where $(-\Delta_\perp)^{-1}$ means multiplication by $1/\mathbf q_\perp^2$ in Fourier space; by the bound on $\CC$ in Section \ref{sec:loop} there is no singularity at $\mathbf q_\perp=0$.
+
+\emph{Sign.} By Section \ref{sec:loop} the products of amplitudes that occur in $\mathcal T_{ab}$ are $a_+a_+$, $\bar a_-\bar a_-$, $a_+\bar a_-$ and their complex conjugates; all others belong to opposite helicities. Under $a_+\to ia_+$, $a_-\to-ia_-$ each of these products changes its sign. So $\mathcal T_{ab}\to-\mathcal T_{ab}$ and $A_S\to-A_S$.
+
+\emph{Not zero.} Only pairs with $\ell\cdot q=0$ survive the integration over $\lambda$. For two waves this requires one positive and one negative frequency, so only $a_+\bar a_-$ and its conjugate occur. Choose the polarisations with $e^\pm\!\cdot\ell=0$ and with fixed components across the rays, $e^+=m+c\,\ell$, $m=(\mathbf e_x+i\mathbf e_y)/\sqrt2$. Let $z=k_x+ik_y$ be the components of $\mathbf k$ across the rays. For $k_1$ in $a_+$ and $k_2$ in $\bar a_-$ with $\ell\cdot k_1=\ell\cdot k_2=\nu$ one finds that $q^2=|z_1-z_2|^2$, $\CC=(z_1-z_2)^4/4$ and $(\ell\cdot K)^2=4\nu^2$ in (\ref{mom}), where $k_2$ enters with the opposite sign. So
+\begin{multline}\label{kernel}
+\int\mathcal T_{ab}\ell^a\ell^b\,\dd\lambda=\frac{\hbar}{11520\pi^2}\iint\!\dd^3k_1\,\dd^3k_2\;2\pi\,\delta(\ell\cdot k_1-\ell\cdot k_2)\;\nu^2\,\frac{(z_1-z_2)^3}{\bar z_1-\bar z_2}\\
+\times a_+(k_1)\,\overline{a_-(k_2)}\,e^{i(k_1-k_2)\cdot x}+\text{c.c.}
+\end{multline}
+Averaging with $S$ multiplies the integrand by the Fourier transform $\hat S$ of $S$ at the transverse momentum $z_1-z_2$, up to the sign convention. It is continuous and not identically zero, so $\hat S\neq0$ on an open set. Take $a_+$ and $a_-$ supported near two momenta whose difference lies in this set. Then the kernel is continuous and not zero there, and for amplitudes with small support and a suitable phase $A_S\neq0$.
+\end{proof}
+
+\noindent\textbf{Example 1: crossing waves.} Let two circularly polarised waves of opposite helicity and real amplitudes $h_1,h_2$ cross,
+\[
+h_{ab}=h_1\,e^+_ae^+_b\,e^{ik_1\cdot x}+h_2\,e^-_ae^-_b\,e^{ik_2\cdot x}+\text{c.c.},\qquad \ell\cdot k_1=\ell\cdot k_2=\nu .
+\]
+The mean value of $\mathcal T_{ab}\ell^a\ell^b$ along the light ray through $x$ is
+\[
+\frac{\hbar\,\nu^2\,\mathbf q_\perp^2}{5760\pi^2}\;h_1h_2\cos(\mathbf q_\perp\!\cdot\mathbf x+\delta),\qquad \mathbf q_\perp=\mathbf k_{1\perp}-\mathbf k_{2\perp},
+\]
+where $\delta$ does not depend on the position across the rays. For $h_1h_2\neq0$ it is positive on half of the rays and negative on the other half.
+
+\medskip\noindent\textbf{Example 2: a ray that is not focused.} Let the wave be rotationally symmetric and let the light ray be the axis. With the polarisations above this means $a_+=\alpha\,e^{-2i\varphi}$ and $a_-=\beta\,e^{2i\varphi}$, where $z=re^{i\varphi}$ and $\alpha,\beta$ depend only on $r$ and $\nu$. The average of the kernel in (\ref{kernel}) over the angles is, for $r_1>r_2>0$,
+\[
+\Bigl\langle\frac{(z_1-z_2)^3}{\bar z_1-\bar z_2}\,e^{-2i\varphi_1-2i\varphi_2}\Bigr\rangle=\frac{r_2^2\,(3r_1^2-r_2^2)}{r_1^2}>0,
+\]
+and symmetric for $r_1<r_2$. With $r_i=e^{s_i}$ and $s=s_1-s_2$ this is $r_1r_2\,(3e^{-|s|}-e^{-3|s|})$, and the Fourier transform of $3e^{-|s|}-e^{-3|s|}$ is $48/((1+w^2)(9+w^2))>0$. So the kernel is positive definite. For every $\alpha\not\equiv0$ the integral along each light ray on the axis, whatever the time at which the ray passes the origin, is therefore positive if $\beta=\alpha$, when the wave is invariant under reflections in planes through the axis, and negative if $\beta=-\alpha$, when it changes sign under them. On the axis the tidal field $C_{abcd}\ell^b\ell^d$ across the ray vanishes by symmetry, so at first order this ray has no shear.
+
+\section{Total energy and momentum}\label{sec:mass}
+\begin{proposition}\label{zero}
+$\int\mathcal T_{0b}(t,\mathbf x)\,\dd^3x=0$ for every $t$ and $b=0,1,2,3$, and the integral converges absolutely.
+\end{proposition}
+\begin{proof}
+At large distances the wave packets (\ref{wave}) are concentrated near the light cone, and by the peeling property of solutions of the linear equations $C\cdot C$ and the first bracket in (\ref{five}) are $O(r^{-6})$ there. Their retarded potentials are $O(r^{-5})$ on each surface of constant $t$, so the integral converges absolutely. It is the value of the spatial Fourier transform at $\mathbf q=0$, and we may take the limit $\mathbf q\to0$ in (\ref{mom}).
+
+If both frequencies are positive, then in the limit $\mathbf k_2=-\mathbf k_1$ and $K_0=0$, $q_i=0$, $q_0^2/q^2=-1=\eta_{00}$. Both terms of (\ref{mom}) vanish for $a=0$. The same holds for two negative frequencies. If the signs are different, then $q\to0$, and $|\CC|\le c\,(q^2)^2$ shows that both terms tend to zero. The convergence is uniform on the supports of the amplitudes.
+\end{proof}
+
+\noindent\textbf{The mass.} Consider the semiclassical Einstein equation $G_{ab}=8\pi G\vac{T_{ab}}$ with the scalar field in the incoming vacuum, as an expansion in powers of $\eps$ and of $\hbar$. This is reduction of order: solutions that are not power series in $\hbar$ are excluded by definition \cite{FW}. At order $\eps^2\hbar$ the metric has the source $\mathcal T_{ab}$. By Proposition \ref{zero} it does not change the ADM energy and momentum. So at second order in the waves the mass is
+\[
+M=\frac{\eps^2}{64\pi G}\lim_{t\to-\infty}\int\bigl(|\pd_th|^2+|\nabla h|^2\bigr)\,\dd^3x+O(\hbar^2),
+\]
+the energy of the incoming waves in transverse traceless gauge, as in classical relativity \cite{Is}, with no term of order $\hbar$. Mirzabekian and Vilkovisky showed, without incoming waves, that there is no vacuum radiation as long as the sources are stationary \cite[Section 5]{MV98}, and in the words quoted above they stated the conclusion for the mass in general. For incoming waves (\ref{five}) shows a little more than the decay of the vacuum stress in the past: its total energy and momentum are zero at all times. We do not claim positivity of the mass beyond this expansion. Theorems without expansion, with focusing of light rays or averaged energy inequalities as hypotheses, are in \cite{PSW,HKP}.
+
+\section*{Program and assistance}
+The program \texttt{programs/checks.py} at\\ \url{https://github.com/arhancanli/quantavane-gravitational-wave-vacuum-stress} (Python, standard library only) checks with exact rational arithmetic: the second-order vacuum metric and the full tree amplitude for random waves in arbitrary gauge, Lemma \ref{amp}, the moments and all components of (\ref{mom}) for three values of $\xi$, conservation, the trace, the kernel in (\ref{kernel}), the change of sign, the angular average in Example 2 and the limit for two positive frequencies in Proposition \ref{zero}. It contains controls, wrong versions that it has to reject. It does not check the reduction to the tree amplitude, the superposition of plane waves or the decay estimates.
+
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the program, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The search for earlier work was limited. Of the papers cited here \cite{FW,MV95,MV98,MVZ} were read in the relevant parts, \cite{BGVZ,KO,MN,PSW} in part, and most others only as abstracts. The titles of the papers that cite \cite{FW} were read; none of them announces a decision of the condition.
+
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
+\bibitem{BGVZ} A.~O.~Barvinsky, Yu.~V.~Gusev, V.~V.~Zhytnikov, G.~A.~Vilkovisky, Covariant perturbation theory (IV). Third order in the curvature, report, University of Manitoba 1993, arXiv:0911.1168.
+\bibitem{BDPR} Z.~Bern, L.~J.~Dixon, M.~Perelstein, J.~S.~Rozowsky, One-loop $n$-point helicity amplitudes in (self-dual) gravity, Phys.\ Lett.\ B 444 (1998) 273, arXiv:hep-th/9809160.
+\bibitem{De} S.~Deser, Plane waves do not polarize the vacuum, J.\ Phys.\ A 8 (1975) 1972.
+\bibitem{DV1} M.~Dorca, E.~Verdaguer, Particle creation in a colliding plane wave spacetime: wave packet quantization, Phys.\ Rev.\ D 50 (1994) 2631, arXiv:gr-qc/9403015.
+\bibitem{DV2} M.~Dorca, E.~Verdaguer, Quantum fields interacting with colliding plane waves: the stress-energy tensor and backreaction, Nucl.\ Phys.\ B 484 (1997) 435, arXiv:gr-qc/9605007.
+\bibitem{FW} \'E.~\'E.~Flanagan, R.~M.~Wald, Does back reaction enforce the averaged null energy condition in semiclassical gravity?, Phys.\ Rev.\ D 54 (1996) 6233, arXiv:gr-qc/9602052.
+\bibitem{Gi} G.~W.~Gibbons, Quantized fields propagating in plane-wave spacetimes, Commun.\ Math.\ Phys.\ 45 (1975) 191.
+\bibitem{GO} N.~Graham, K.~D.~Olum, Achronal averaged null energy condition, Phys.\ Rev.\ D 76 (2007) 064001, arXiv:0705.3193.
+\bibitem{HKP} E.~Hafemann, E.-A.~Kontou, J.~A.~Procter, Positive energy theorem with weakened energy conditions and applications in semiclassical gravity, arXiv:2612.03733.
+\bibitem{HE} S.~W.~Hawking, G.~F.~R.~Ellis, The Large Scale Structure of Space-Time, Cambridge University Press 1973.
+\bibitem{Ho} G.~T.~Horowitz, Semiclassical relativity: the weak-field limit, Phys.\ Rev.\ D 21 (1980) 1445.
+\bibitem{Is} R.~A.~Isaacson, Gravitational radiation in the limit of high frequency. II. Nonlinear terms and the effective stress tensor, Phys.\ Rev.\ 166 (1968) 1272.
+\bibitem{KO} E.-A.~Kontou, K.~D.~Olum, Proof of the averaged null energy condition in a classical curved spacetime using a null-projected quantum inequality, Phys.\ Rev.\ D 92 (2015) 124009, arXiv:1507.00297.
+\bibitem{MN} K.~A.~Meissner, H.~Nicolai, Conformal anomalies and gravitational waves, Phys.\ Lett.\ B 772 (2017) 169, arXiv:1607.07312.
+\bibitem{MV95} A.~G.~Mirzabekian, G.~A.~Vilkovisky, The one-loop form factors in the effective action, and production of coherent gravitons from the vacuum, Class.\ Quantum Grav.\ 12 (1995) 2173, arXiv:hep-th/9504028.
+\bibitem{MV98} A.~G.~Mirzabekian, G.~A.~Vilkovisky, Particle creation in the effective action method, Ann.\ Phys.\ 270 (1998) 391, arXiv:gr-qc/9803006 (page numbers of the arXiv version).
+\bibitem{MVZ} A.~G.~Mirzabekian, G.~A.~Vilkovisky, V.~V.~Zhytnikov, Partial summation of the nonlocal expansion for the gravitational effective action in 4 dimensions, Phys.\ Lett.\ B 369 (1996) 215, arXiv:hep-th/9510205 (page number of the arXiv version).
+\bibitem{PSW} R.~Penrose, R.~D.~Sorkin, E.~Woolgar, A positive mass theorem based on the focusing and retardation of null geodesics, arXiv:gr-qc/9301015.
+\bibitem{Vi} M.~Visser, Scale anomalies imply violation of the averaged null energy condition, Phys.\ Lett.\ B 349 (1995) 443, arXiv:gr-qc/9409043.
+\bibitem{WY} R.~M.~Wald, U.~Yurtsever, General proof of the averaged null energy condition for a massless scalar field in two-dimensional curved spacetime, Phys.\ Rev.\ D 44 (1991) 403.
+\bibitem{Yu} U.~Yurtsever, Quantum field theory in a colliding plane-wave background, Phys.\ Rev.\ D 40 (1989) 360.
+\end{thebibliography}
+\end{document}
